@@ -1,4 +1,5 @@
-tedilang is a **general-purpose** interpreted scripting language written in C++.
+# Overview
+tedilang is a **general-purpose** interpreted scripting language written in C++. It's still in the early stages of development.
 
 **Code example**
 ```tedilang
@@ -7,6 +8,6 @@ main {
 }
 ```
 
-***
-
-It's currently in the early stages of development.
+# Installation
+To install tedilang you can use `install.sh` script located in main directory of repository.
+This language is currently supported only on **macOS** and **Linux/Unix**.
