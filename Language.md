@@ -23,6 +23,24 @@ main {
 }
 ```
 
+### `time`
+
+Returns UNIX time:
+```tedilang
+main {
+    output(time());
+}
+```
+
+### `wait`
+
+Suspends program to specified amount of seconds:
+```tedilang
+main {
+    wait(5);
+}
+```
+
 # Keywords
 ### `let`
 
