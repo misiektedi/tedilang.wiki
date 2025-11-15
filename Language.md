@@ -70,7 +70,7 @@ main {
 Checks a condition and executes a block — if condition isn't true, it executes else block:
 ```tedilang
 main {
-    if: 1 > 2: {
+    if: 1 > 2 {
         output("This will not run");
     } else {
         output("This will run");
