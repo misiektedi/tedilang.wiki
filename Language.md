@@ -19,7 +19,7 @@ main {
 
 ### `input`
 
-Prints values to the screen:
+Get value from the user:
 ```tedilang
 main {
     let: string x = input("Hello!");
