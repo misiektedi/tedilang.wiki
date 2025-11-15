@@ -54,6 +54,15 @@ main {
 }
 ```
 
+### `exit`
+
+Stops program:
+```tedilang
+main {
+    exit();
+}
+```
+
 # Keywords
 ### `let`
 
