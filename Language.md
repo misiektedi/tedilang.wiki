@@ -11,6 +11,19 @@ Prints values to the screen:
 ```tedilang
 main {
     output("Hello!");
+
+    let: string x = "misiektedi";
+    output(x);
+}
+```
+
+### `input`
+
+Prints values to the screen:
+```tedilang
+main {
+    let: string x = input("Hello!");
+    output(x);
 }
 ```
 
