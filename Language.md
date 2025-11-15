@@ -74,7 +74,7 @@ main {
 }
 ```
 
-`let` also supports calculations `(+, -, *, /)` using other variables:
+`let` also supports calculations `(+, -, *, /)` which includes using other variables:
 ```tedilang
 main {
     let: int x = 5 + 5;
