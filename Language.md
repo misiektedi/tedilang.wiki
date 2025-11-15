@@ -65,6 +65,14 @@ main {
 }
 ```
 
+`let` also supports calculations `(+, -, *, /)` using other variables:
+```tedilang
+main {
+    let: int x = 5 + 5;
+    let: int y = 10 + x;
+}
+```
+
 ### `if`
 
 Checks a condition and executes a block — if condition isn't true, it executes else block:
