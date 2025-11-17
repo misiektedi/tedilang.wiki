@@ -12,7 +12,7 @@ Prints values to the screen:
 main {
     output("Hello!");
 
-    let: string x = "misiektedi";
+    let: string x = "Hi!";
     output(x);
 }
 ```
@@ -22,8 +22,8 @@ main {
 Get value from the user:
 ```tedilang
 main {
-    let: string x = input("Hello!");
-    output(x);
+    let: string x = input("What's your name?");
+    output("Your name is: " ~ x);
 }
 ```
 
@@ -82,6 +82,15 @@ main {
 }
 ```
 
+You can also change the value of existing variable:
+```tedilang
+main {
+    let: int x = 5;
+    x = 8;
+    x = 10 + x;
+}
+```
+
 ### `if`
 
 Checks a condition and executes a block — if condition isn't true, it executes else block:
@@ -91,6 +100,19 @@ main {
         output("This will not run");
     } else {
         output("This will run");
+    };
+}
+```
+
+### `while`
+
+Checks a condition and continues looping while it remains true:
+```tedilang
+main {
+    let: int x = 1;
+    
+    while: x < 5 {
+        output(x);
     };
 }
 ```
