@@ -9,5 +9,10 @@ main {
 ```
 
 # Installation
-To install tedilang you can use `install.sh` script located in main directory of repository.
-This language is currently supported only on **macOS** and **Linux/Unix**.
+To install latest version of tedilang you must copy and paste command to your terminal from below:
+```sh
+sudo curl -s https://raw.githubusercontent.com/misiektedi/tedilang/main/install.sh | sh
+```
+
+Or you can use `install.sh` script located in main directory of repository.
+### This language is currently supported only on **macOS** and **Linux/Unix**.
