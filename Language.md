@@ -86,7 +86,7 @@ main {
 }
 ```
 
-`let` also supports calculations `(+, -, *, /)` which includes using other variables:
+`let` also supports calculations `(+, -, *, /, %)` which includes using other variables:
 ```tedilang
 main {
     let: int x = 5 + 5;
@@ -94,12 +94,14 @@ main {
 }
 ```
 
-You can also change the value of existing variable:
+You can also change the value of existing variables:
 ```tedilang
 main {
     let: int x = 5;
     x = 8;
-    x = 10 + x;
+    x = 10 / x;
+    x += 5;
+    x -= 2;
 }
 ```
 
