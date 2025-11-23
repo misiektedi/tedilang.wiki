@@ -74,6 +74,7 @@ main {
     output(x);
 }
 ```
+When you write e.g. `include: "variables";`, interpreter will look for a file named `variables.tedi` in the same directory as entry file.
 
 ### `let`
 
