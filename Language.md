@@ -1,5 +1,5 @@
 # Basics
-Every **tedilang** script must have a `main` block to start executing its code.
+Every **tedilang** script must have a `main` block to start executing its code. All code written in **tedilang** should have `.tedi` file extensions.
 
 ## Syntax
 Every instruction must have a semicolon at the end of each statement (`;`).
@@ -64,6 +64,17 @@ main {
 ```
 
 # Keywords
+### `include`
+
+Includes other `.tedi` source files. All included files are sharing the same runtime context _(so you can use the same variables etc. in all included files)_:
+```tedilang
+include: "variables";
+
+main {
+    output(x);
+}
+```
+
 ### `let`
 
 Declares variable of different types (`int`, `string`):
